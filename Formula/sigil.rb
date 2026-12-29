@@ -2,25 +2,25 @@ class Sigil < Formula
   desc "Automated security auditing for AI agent code"
   homepage "https://sigilsec.ai"
   license "Apache-2.0"
-  version "1.3.7"
+  version "1.3.8"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.7/sigil-macos-arm64.tar.gz"
-      sha256 "6277c9218d661b917ffd296ac4239887505ef55bc4f09c67701adc0fee77e375"
+      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.8/sigil-macos-arm64.tar.gz"
+      sha256 "d0dd423634c42c0b1a83e47f9f327ce3bdde7e1493cac5e4e19b851304656f61"
     else
-      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.7/sigil-macos-x64.tar.gz"
-      sha256 "266bc34f8df9103bb29af7a2c45c5f38c188bcac1e5799ebb1f69a2d194814e2"
+      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.8/sigil-macos-x64.tar.gz"
+      sha256 "73c97b85976e4d6e3d4aaa6a4096560a345cafff8da43a7b33055ea90f3376f6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.7/sigil-linux-arm64.tar.gz"
-      sha256 "8de1bde83d61e4eb5384dbda8a38c0e51f12b66eb034ea36f656826138409835"
+      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.8/sigil-linux-arm64.tar.gz"
+      sha256 "801df0d873d405079372d4c0ec2f2dbc0391693c77cee3c9cf2b37a7dc70babf"
     else
-      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.7/sigil-linux-x64.tar.gz"
-      sha256 "758d5079cd19cf8eb99f29987c78d388514e04dc9087f50baf429c870b272747"
+      url "https://github.com/NOMARK-PUBLIC/sigil/releases/download/v1.3.8/sigil-linux-x64.tar.gz"
+      sha256 "124f54b5ccee1f04c44b9c3ecfad348cae08113db0ea543642975a2ca2394474"
     end
   end
 
